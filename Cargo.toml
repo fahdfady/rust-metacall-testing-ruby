@@ -1,0 +1,10 @@
+[package]
+name = "rust-metacall-testing-ruby"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+metacall = "0.5.6"
+
+[build-dependencies]
+metacall-sys = "0.1.2"
